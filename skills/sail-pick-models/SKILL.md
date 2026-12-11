@@ -21,11 +21,11 @@ There is one default and three optional role overrides:
 - `review` for Sail Review and optional verification fanouts.
 
 A role with no override inherits the default. The built-in default is DeepSeek
-V4 Flash 0731, so a fresh installation uses it for every role. The curated
-models are DeepSeek V4.1 Flash 1017, DeepSeek V4 Flash
-0731, GLM-5.3, GLM-5.3-Flash, DeepSeek V4 Pro 0813, Kimi K3, and Gemma 4 31B
-IT (BF16). GLM-5.3 is also the availability fallback a delegation finishes on
-when its selected model cannot serve the request.
+V4.1 Flash 1017, so a fresh installation uses it for every role. The curated
+models are DeepSeek V4.1 Flash 1017, GLM-5.3, GLM-5.3-Flash, DeepSeek V4 Pro
+0813, Kimi K3, Kimi K3.1 Pro, and Gemma 4 31B IT (BF16). DeepSeek V4.1 Flash
+1017 is also the availability fallback a delegation finishes on when its
+selected model cannot serve the request.
 
 ## Apply the request
 

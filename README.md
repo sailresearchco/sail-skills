@@ -7,12 +7,12 @@ every case. It also includes a skill for migrating applications to Sail.
 
 The plugin uses standard `SKILL.md` folders and one `sail-delegate` MCP server.
 The same skill payload and server launch command ship for Claude Code and local
-Codex sessions. DeepSeek V4 Flash 0731 is the initial worker default. You can
+Codex sessions. DeepSeek V4.1 Flash 1017 is the initial worker default. You can
 save a different default and optional overrides for recon, implementation, and
 review work with the model picker skill. These settings persist on the same
 device and affect new delegations. An explicit model on one delegation still
 wins for that call. When a selected model is unavailable for delegation, Sail
-can fall back to GLM-5.3 and records the model that served.
+can fall back to DeepSeek V4.1 Flash 1017 and records the model that served.
 
 The server exposes nine tools: `sail_delegate`, `sail_fanout`, `sail_await`,
 `sail_collect`, `sail_resume`, `sail_cancel`, and three tools for reading,
