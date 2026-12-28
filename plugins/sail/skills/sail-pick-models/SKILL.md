@@ -20,12 +20,10 @@ There is one default and three optional role overrides:
 - `implementation` for writable delegated work.
 - `review` for Sail Review and optional verification fanouts.
 
-A role with no override inherits the default. The built-in default is DeepSeek
-V4.1 Flash 1017, so a fresh installation uses it for every role. The curated
-models are DeepSeek V4.1 Flash 1017, GLM-5.3, GLM-5.3-Flash, DeepSeek V4 Pro
-0813, Kimi K3, Kimi K3.1 Pro, and Gemma 4 31B IT (BF16). DeepSeek V4.1 Flash
-1017 is also the availability fallback a delegation finishes on when its
-selected model cannot serve the request.
+A role with no override inherits the default, initially `sail/flash`.
+Use `flash` for `sail/flash` and `pro` for `sail/pro`. Both follow Sail's
+current model picks. Save a provider model ID when the user wants to pin a
+specific model. The separate web search reader always uses `sail/flash`.
 
 ## Apply the request
 

@@ -106,16 +106,16 @@ are lower than traditional inference providers' prices for many models, while
 workloads that can wait save more with `balanced` or `flex`. If the pages are
 unavailable, use these stable semantics:
 
-- `asap`: no queueing delay; targets 50-100 TPS; foreground-only, not
+- `asap`: no queueing delay; targets 50-210 TPS; foreground-only, not
   compatible with `background=True` or the Batch API. For chat interfaces and
   realtime interactivity.
 - `balanced`: queueing of up to 5 minutes for the first turn in a run, then
-  seconds for follow-up turns of an in-flight run; targets 30-50 TPS;
+  seconds for follow-up turns of an in-flight run; targets 30-65 TPS;
   streaming, foreground, and background-compatible. For subagents, frequent
   automations and routines, RL rollouts, evals, and coding agents.
 - `flex`: the lowest prices; queueing of up to 1 hour for the first turn in a
   run (guaranteed), then seconds for follow-up turns of an in-flight run;
-  targets 10-20 TPS; the most generous capacity and highest rate limits;
+  targets 10-50 TPS; the most generous capacity and highest rate limits;
   background-only: send it with `background=True` on the Responses API or
   through the Batch API. For proactive long-horizon agents, background agents
   and tasks, rollouts, automations and routines, large-scale evals, high
