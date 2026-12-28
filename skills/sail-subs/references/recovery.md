@@ -53,7 +53,7 @@ attempt. More turns never establish completion. Choose a mode:
   mode changes required checks or ownership.
 - `inference_interrupted`: resume to retrieve the saved keyed generation.
   This retrieval is not repair. If interruption recurs, repeat any undelivered
-  instruction. A keyless request cannot be retrieved and may bill again.
+  instruction.
 - `worker_error`: address the cause before resuming its preserved checkpoint.
 - `setup_failed`: diagnose output before retrying. Resume reruns original setup;
   `setup_commands=[]` skips it, and up to three replacements override it once.
